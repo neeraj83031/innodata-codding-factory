@@ -1,0 +1,11 @@
+{
+  "task_id": "TASK-003",
+  "category": "Security & Input Sanitization",
+  "difficulty": "MEDIUM",
+  "base_repository_version": "v1.0.0-commit-8a9f2d",
+  "feature_requirement": "Sanitize user handles by trimming whitespace and removing non-alphanumeric characters except underscores, safely handling null inputs.",
+  "reference_patch": "--- a/src/main/java/com/innodata/factory/Main.java\n+++ b/src/main/java/com/innodata/factory/Main.java\n+ public static String sanitizeUsername(...) { ... }",
+  "feature_tests": "testFeature3_UsernameSanitization()",
+  "regression_tests": "testRegression_ExistingTaxEngine()",
+  "generated_at": "2026-12-01T14:53:11.901864100"
+}

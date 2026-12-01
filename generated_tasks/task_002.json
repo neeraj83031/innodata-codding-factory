@@ -1,0 +1,11 @@
+{
+  "task_id": "TASK-002",
+  "category": "E-Commerce Pricing",
+  "difficulty": "MEDIUM",
+  "base_repository_version": "v1.0.0-commit-8a9f2d",
+  "feature_requirement": "Add case-insensitive promo code 'HACK20' for 20% discount while rejecting negative prices and preserving 18% GST calculation.",
+  "reference_patch": "--- a/src/main/java/com/innodata/factory/Main.java\n+++ b/src/main/java/com/innodata/factory/Main.java\n+ public static double calculateDiscountedPrice(...) { ... }",
+  "feature_tests": "testFeature1_DiscountCalculation()",
+  "regression_tests": "testRegression_ExistingTaxEngine()",
+  "generated_at": "2026-12-01T14:53:11.895865"
+}
